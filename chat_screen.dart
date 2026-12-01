@@ -144,8 +144,7 @@ class _ChatScreenState extends State<ChatScreen> {
                         fillColor: Colors.white,
                         contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
                         border: OutlineInputBorder(
-                          borderRadius: BorderRadius.circular(24),
-                          borderSide: BorderSide.none,
+                        borderSide: BorderSide.none,
                         ),
                       ),
                     ),
